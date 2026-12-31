@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Vedika! 👋
 
-<!--
-**vedikaappani/vedikaappani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year B.Tech CSE Data Engineering student.
 
-Here are some ideas to get you started:
+💻 Interested in Data Engineering, Python, SQL and Cloud Technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Learning
+- Python
+- C++
+- SQL
+- Data Structures
+- Cloud Fundamentals
+
+### Projects
+- Risk Radar – Third-party Vendor Risk Monitoring
+- SafarSaathi Kids – School Transport Safety Concept
+- C++ Programming – Academic Practice
+
+### My Goals
+- Build practical Data Engineering projects.
+- Improve my Python and SQL skills.
+- Learn cloud data technologies.
+- Prepare for Data Engineering internships.
+
+### Connect With Me
+- GitHub: [@vedikaappani](https://github.com/vedikaappani)
